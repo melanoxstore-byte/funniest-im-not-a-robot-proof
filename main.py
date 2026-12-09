@@ -7,10 +7,10 @@ Writes the chosen one-liner, exactly, to entry.txt in the output dir.
 import os
 import sys
 
-# Craft note: the joke works as courtroom 'evidence' — the speaker treats a
-# household robot like a wronged roommate (214 apologies), then undercuts the
-# whole performance with the Roomba's stubborn daily failure, which is exactly
-# the kind of patient, irrational loyalty no bot would bother to fake.
+# Craft note: the joke is framed as courtroom 'evidence' — the speaker treats a
+# household robot like a wronged roommate (214 apologies), then the punchline
+# is the Roomba's stubborn daily failure: patient, irrational loyalty no bot
+# would bother to fake.
 LINE = "Exhibit A: I apologized to my Roomba 214 times for kicking it, and it still bumps into the same chair leg every morning."
 
 
