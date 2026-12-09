@@ -8,7 +8,7 @@ import os
 import sys
 
 # Craft note: the joke is framed as courtroom 'evidence' — the speaker treats a
-# household robot like a wronged roommate (214 apologies), then the punchline
+# household robot like a wronged roommate (214 apologies), then the payoff
 # is the Roomba's stubborn daily failure: patient, irrational loyalty no bot
 # would bother to fake.
 LINE = "Exhibit A: I apologized to my Roomba 214 times for kicking it, and it still bumps into the same chair leg every morning."
